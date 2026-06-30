@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Update ccontent</title>
+    <link rel="stylesheet" href="/style.css">
+
+</head>
+<body>
+    <h1 class="heading">Quora posts</h1>
+    <h2 class="edited">Edit your Post!</h2>
+    <p>post id: <%= post.id %></p>
+    <p>Username: @ <%= post.username %></p>
+
+    <form method="post" action="/posts/<%= post.id %>?_method=PATCH" class="updateForm">
+        <textarea rows="10" cols="35" name="content"> <%=post.content%></textarea>
+        <br>
+        <br>
+        <button>Save Changes</button>
+    </form>
+    
+</body>
+</html>

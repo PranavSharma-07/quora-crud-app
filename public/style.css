@@ -1,0 +1,177 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f5f5f5;
+    color:#222;
+    padding:40px;
+}
+
+/* Heading */
+
+.heading{
+    text-align:center;
+    color:#B92B27;
+    margin-bottom:35px;
+    font-size:2.4rem;
+}
+
+/* Sub Heading */
+
+.edited,
+.indivisual{
+    text-align:center;
+    margin-bottom:20px;
+    color:#444;
+}
+
+/* Post Card */
+
+.post{
+    background:#fff;
+    border-radius:12px;
+    padding:20px;
+    margin:25px auto;
+    width:70%;
+    box-shadow:0 4px 15px rgba(0,0,0,.08);
+    border-left:6px solid #B92B27;
+}
+
+/* Username */
+
+.username{
+    color:#B92B27;
+    margin-bottom:12px;
+    font-size:1.15rem;
+}
+
+/* Content */
+
+.content{
+    color:#333;
+    line-height:1.6;
+    margin-bottom:20px;
+    font-weight:400;
+}
+
+/* Paragraph */
+
+p{
+    text-align:center;
+    margin-bottom:15px;
+    color:#555;
+}
+
+/* Buttons */
+
+button{
+    background:#B92B27;
+    color:white;
+    border:none;
+    padding:10px 18px;
+    border-radius:7px;
+    cursor:pointer;
+    font-size:14px;
+    transition:.25s;
+}
+
+button:hover{
+    background:#92231f;
+}
+
+/* Links */
+
+a{
+    text-decoration:none;
+}
+
+/* Delete Form */
+
+form{
+    display:inline;
+}
+
+/* New Post Button */
+
+body > a{
+    display:flex;
+    justify-content:center;
+    text-decoration:none;
+    margin-top:25px;
+}
+
+/* Forms */
+
+.newContentForm,
+.updateForm{
+    width:450px;
+    background:white;
+    padding:30px;
+    margin:35px auto;
+    border-radius:12px;
+    box-shadow:0 4px 15px rgba(0,0,0,.08);
+}
+
+/* Inputs */
+
+input,
+textarea{
+    width:100%;
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    font-size:15px;
+    outline:none;
+}
+
+input{
+    margin-bottom:18px;
+}
+
+textarea{
+    resize:vertical;
+}
+
+/* Focus */
+
+input:focus,
+textarea:focus{
+    border:1px solid #B92B27;
+}
+
+/* Form Button */
+
+.newContentForm button,
+.updateForm button{
+    width:100%;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+    body{
+        padding:20px;
+    }
+
+    .post{
+        width:100%;
+    }
+
+    .newContentForm,
+    .updateForm{
+        width:100%;
+    }
+
+    button{
+        margin-top:8px;
+    }
+
+}
